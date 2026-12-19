@@ -3,7 +3,7 @@ module github.com/sarumaj/water-maker
 go 1.26.0
 
 require (
-	fyne.io/fyne/v2 v2.8.4
+	fyne.io/fyne/v2 v2.8.5
 	github.com/httpsOmkar/graphics-go v0.0.0-20191104103446-7a2f2ed96a63
 )
 
